@@ -1,0 +1,252 @@
+
+
+================================================================
+== Vitis HLS Report for 'MPCallocate_0627'
+================================================================
+* Date:           Thu Nov 21 11:47:04 2024
+
+* Version:        2022.1 (Build 3526262 on Mon Apr 18 15:48:16 MDT 2022)
+* Project:        HLS_v23_v19_2level_new_20khz
+* Solution:       System_12_with2level_300v_gmpn2b_c2 (Vivado IP Flow Target)
+* Product family: kintex7
+* Target device:  xc7k325t-fbv676-2
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  4.026 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max   | min | max |   Type  |
+    +---------+---------+----------+----------+-----+-----+---------+
+    |        0|        0|      0 ns|      0 ns|    0|    0|       no|
+    +---------+---------+----------+----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        N/A
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+--------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |   LUT  | URAM|
++-----------------+---------+-----+--------+--------+-----+
+|DSP              |        -|    -|       -|       -|    -|
+|Expression       |        -|    -|       0|     702|    -|
+|FIFO             |        -|    -|       -|       -|    -|
+|Instance         |        -|    -|       0|      72|    -|
+|Memory           |        -|    -|       -|       -|    -|
+|Multiplexer      |        -|    -|       -|       -|    -|
+|Register         |        -|    -|       -|       -|    -|
++-----------------+---------+-----+--------+--------+-----+
+|Total            |        0|    0|       0|     774|    0|
++-----------------+---------+-----+--------+--------+-----+
+|Available        |      890|  840|  407600|  203800|    0|
++-----------------+---------+-----+--------+--------+-----+
+|Utilization (%)  |        0|    0|       0|      ~0|    0|
++-----------------+---------+-----+--------+--------+-----+
+
++ Detail: 
+    * Instance: 
+    +-------------------+--------------+---------+----+---+----+-----+
+    |      Instance     |    Module    | BRAM_18K| DSP| FF| LUT| URAM|
+    +-------------------+--------------+---------+----+---+----+-----+
+    |mux_28_8_1_1_U98   |mux_28_8_1_1  |        0|   0|  0|   9|    0|
+    |mux_28_8_1_1_U99   |mux_28_8_1_1  |        0|   0|  0|   9|    0|
+    |mux_28_8_1_1_U100  |mux_28_8_1_1  |        0|   0|  0|   9|    0|
+    |mux_28_8_1_1_U101  |mux_28_8_1_1  |        0|   0|  0|   9|    0|
+    |mux_28_8_1_1_U102  |mux_28_8_1_1  |        0|   0|  0|   9|    0|
+    |mux_28_8_1_1_U103  |mux_28_8_1_1  |        0|   0|  0|   9|    0|
+    |mux_28_8_1_1_U104  |mux_28_8_1_1  |        0|   0|  0|   9|    0|
+    |mux_28_8_1_1_U105  |mux_28_8_1_1  |        0|   0|  0|   9|    0|
+    +-------------------+--------------+---------+----+---+----+-----+
+    |Total              |              |        0|   0|  0|  72|    0|
+    +-------------------+--------------+---------+----+---+----+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +--------------------------+----------+----+---+----+------------+------------+
+    |       Variable Name      | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +--------------------------+----------+----+---+----+------------+------------+
+    |t1_V_1_fu_444_p2          |         +|   0|  0|  15|           8|           8|
+    |t1_V_2_fu_520_p2          |         +|   0|  0|  15|           8|           8|
+    |t1_V_3_fu_596_p2          |         +|   0|  0|  15|           8|           8|
+    |t1_V_4_fu_672_p2          |         +|   0|  0|  15|           8|           8|
+    |t1_V_5_fu_748_p2          |         +|   0|  0|  15|           8|           8|
+    |t1_V_6_fu_824_p2          |         +|   0|  0|  15|           8|           8|
+    |t1_V_7_fu_900_p2          |         +|   0|  0|  15|           8|           8|
+    |t1_V_fu_368_p2            |         +|   0|  0|  15|           8|           8|
+    |sub_ln911_1_fu_482_p2     |         -|   0|  0|  15|           8|           8|
+    |sub_ln911_2_fu_558_p2     |         -|   0|  0|  15|           8|           8|
+    |sub_ln911_3_fu_634_p2     |         -|   0|  0|  15|           8|           8|
+    |sub_ln911_4_fu_710_p2     |         -|   0|  0|  15|           8|           8|
+    |sub_ln911_5_fu_786_p2     |         -|   0|  0|  15|           8|           8|
+    |sub_ln911_6_fu_862_p2     |         -|   0|  0|  15|           8|           8|
+    |sub_ln911_7_fu_924_p2     |         -|   0|  0|  15|           3|           8|
+    |sub_ln911_fu_406_p2       |         -|   0|  0|  15|           8|           8|
+    |and_ln910_1_fu_462_p2     |       and|   0|  0|   2|           1|           1|
+    |and_ln910_2_fu_538_p2     |       and|   0|  0|   2|           1|           1|
+    |and_ln910_3_fu_614_p2     |       and|   0|  0|   2|           1|           1|
+    |and_ln910_4_fu_690_p2     |       and|   0|  0|   2|           1|           1|
+    |and_ln910_5_fu_766_p2     |       and|   0|  0|   2|           1|           1|
+    |and_ln910_6_fu_842_p2     |       and|   0|  0|   2|           1|           1|
+    |and_ln910_7_fu_918_p2     |       and|   0|  0|   2|           1|           1|
+    |and_ln910_fu_386_p2       |       and|   0|  0|   2|           1|           1|
+    |icmp_ln1065_10_fu_544_p2  |      icmp|   0|  0|  11|           8|           1|
+    |icmp_ln1065_11_fu_572_p2  |      icmp|   0|  0|  11|           8|           2|
+    |icmp_ln1065_12_fu_602_p2  |      icmp|   0|  0|  11|           8|           1|
+    |icmp_ln1065_13_fu_620_p2  |      icmp|   0|  0|  11|           8|           1|
+    |icmp_ln1065_14_fu_648_p2  |      icmp|   0|  0|  11|           8|           2|
+    |icmp_ln1065_15_fu_678_p2  |      icmp|   0|  0|  11|           8|           1|
+    |icmp_ln1065_16_fu_696_p2  |      icmp|   0|  0|  11|           8|           1|
+    |icmp_ln1065_17_fu_724_p2  |      icmp|   0|  0|  11|           8|           2|
+    |icmp_ln1065_18_fu_754_p2  |      icmp|   0|  0|  11|           8|           1|
+    |icmp_ln1065_19_fu_772_p2  |      icmp|   0|  0|  11|           8|           1|
+    |icmp_ln1065_20_fu_800_p2  |      icmp|   0|  0|  11|           8|           2|
+    |icmp_ln1065_21_fu_830_p2  |      icmp|   0|  0|  11|           8|           1|
+    |icmp_ln1065_22_fu_848_p2  |      icmp|   0|  0|  11|           8|           1|
+    |icmp_ln1065_23_fu_876_p2  |      icmp|   0|  0|  11|           8|           2|
+    |icmp_ln1065_24_fu_906_p2  |      icmp|   0|  0|  11|           8|           1|
+    |icmp_ln1065_5_fu_420_p2   |      icmp|   0|  0|  11|           8|           2|
+    |icmp_ln1065_6_fu_450_p2   |      icmp|   0|  0|  11|           8|           1|
+    |icmp_ln1065_7_fu_468_p2   |      icmp|   0|  0|  11|           8|           1|
+    |icmp_ln1065_8_fu_496_p2   |      icmp|   0|  0|  11|           8|           2|
+    |icmp_ln1065_9_fu_526_p2   |      icmp|   0|  0|  11|           8|           1|
+    |icmp_ln1065_fu_374_p2     |      icmp|   0|  0|  11|           8|           1|
+    |icmp_ln1073_10_fu_684_p2  |      icmp|   0|  0|  11|           8|           3|
+    |icmp_ln1073_11_fu_760_p2  |      icmp|   0|  0|  11|           8|           3|
+    |icmp_ln1073_12_fu_836_p2  |      icmp|   0|  0|  11|           8|           3|
+    |icmp_ln1073_13_fu_912_p2  |      icmp|   0|  0|  11|           8|           3|
+    |icmp_ln1073_7_fu_456_p2   |      icmp|   0|  0|  11|           8|           3|
+    |icmp_ln1073_8_fu_532_p2   |      icmp|   0|  0|  11|           8|           3|
+    |icmp_ln1073_9_fu_608_p2   |      icmp|   0|  0|  11|           8|           3|
+    |icmp_ln1073_fu_380_p2     |      icmp|   0|  0|  11|           8|           3|
+    |icmp_ln902_fu_344_p2      |      icmp|   0|  0|  11|           8|           2|
+    |icmp_ln911_fu_392_p2      |      icmp|   0|  0|  11|           8|           1|
+    |select_ln232_1_fu_426_p3  |    select|   0|  0|   2|           1|           1|
+    |select_ln232_2_fu_502_p3  |    select|   0|  0|   2|           1|           2|
+    |select_ln232_3_fu_578_p3  |    select|   0|  0|   2|           1|           2|
+    |select_ln232_4_fu_654_p3  |    select|   0|  0|   3|           1|           3|
+    |select_ln232_5_fu_730_p3  |    select|   0|  0|   3|           1|           3|
+    |select_ln232_6_fu_806_p3  |    select|   0|  0|   3|           1|           3|
+    |select_ln232_7_fu_882_p3  |    select|   0|  0|   3|           1|           3|
+    |select_ln232_fu_350_p3    |    select|   0|  0|   2|           1|           2|
+    |select_ln910_1_fu_412_p3  |    select|   0|  0|   8|           1|           8|
+    |select_ln910_2_fu_488_p3  |    select|   0|  0|   8|           1|           8|
+    |select_ln910_3_fu_564_p3  |    select|   0|  0|   8|           1|           8|
+    |select_ln910_4_fu_640_p3  |    select|   0|  0|   8|           1|           8|
+    |select_ln910_5_fu_716_p3  |    select|   0|  0|   8|           1|           8|
+    |select_ln910_6_fu_792_p3  |    select|   0|  0|   8|           1|           8|
+    |select_ln910_7_fu_868_p3  |    select|   0|  0|   8|           1|           8|
+    |select_ln910_fu_930_p3    |    select|   0|  0|   8|           1|           8|
+    |select_ln911_1_fu_474_p3  |    select|   0|  0|   3|           1|           1|
+    |select_ln911_2_fu_550_p3  |    select|   0|  0|   3|           1|           2|
+    |select_ln911_3_fu_626_p3  |    select|   0|  0|   3|           1|           2|
+    |select_ln911_4_fu_702_p3  |    select|   0|  0|   3|           1|           3|
+    |select_ln911_5_fu_778_p3  |    select|   0|  0|   3|           1|           3|
+    |select_ln911_6_fu_854_p3  |    select|   0|  0|   3|           1|           3|
+    |select_ln911_fu_398_p3    |    select|   0|  0|   3|           1|           3|
+    +--------------------------+----------+----+---+----+------------+------------+
+    |Total                     |          |   0|  0| 702|         402|         291|
+    +--------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    N/A
+
+    * Register: 
+    N/A
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++--------------+-----+-----+------------+------------------+--------------+
+|   RTL Ports  | Dir | Bits|  Protocol  |   Source Object  |    C Type    |
++--------------+-----+-----+------------+------------------+--------------+
+|ap_ready      |  out|    1|  ap_ctrl_hs|  MPCallocate_0627|  return value|
+|ap_return_0   |  out|    8|  ap_ctrl_hs|  MPCallocate_0627|  return value|
+|ap_return_1   |  out|    8|  ap_ctrl_hs|  MPCallocate_0627|  return value|
+|ap_return_2   |  out|    8|  ap_ctrl_hs|  MPCallocate_0627|  return value|
+|ap_return_3   |  out|    8|  ap_ctrl_hs|  MPCallocate_0627|  return value|
+|ap_return_4   |  out|    8|  ap_ctrl_hs|  MPCallocate_0627|  return value|
+|ap_return_5   |  out|    8|  ap_ctrl_hs|  MPCallocate_0627|  return value|
+|ap_return_6   |  out|    8|  ap_ctrl_hs|  MPCallocate_0627|  return value|
+|ap_return_7   |  out|    8|  ap_ctrl_hs|  MPCallocate_0627|  return value|
+|ap_return_8   |  out|    8|  ap_ctrl_hs|  MPCallocate_0627|  return value|
+|ap_return_9   |  out|    8|  ap_ctrl_hs|  MPCallocate_0627|  return value|
+|ap_return_10  |  out|    8|  ap_ctrl_hs|  MPCallocate_0627|  return value|
+|ap_return_11  |  out|    8|  ap_ctrl_hs|  MPCallocate_0627|  return value|
+|ap_return_12  |  out|    8|  ap_ctrl_hs|  MPCallocate_0627|  return value|
+|ap_return_13  |  out|    8|  ap_ctrl_hs|  MPCallocate_0627|  return value|
+|ap_return_14  |  out|    8|  ap_ctrl_hs|  MPCallocate_0627|  return value|
+|ap_return_15  |  out|    8|  ap_ctrl_hs|  MPCallocate_0627|  return value|
+|ap_ce         |   in|    1|  ap_ctrl_hs|  MPCallocate_0627|  return value|
+|p_read        |   in|    8|     ap_none|            p_read|        scalar|
+|p_read1       |   in|    8|     ap_none|           p_read1|        scalar|
+|p_read2       |   in|    8|     ap_none|           p_read2|        scalar|
+|p_read3       |   in|    8|     ap_none|           p_read3|        scalar|
+|p_read4       |   in|    8|     ap_none|           p_read4|        scalar|
+|p_read5       |   in|    8|     ap_none|           p_read5|        scalar|
+|p_read6       |   in|    8|     ap_none|           p_read6|        scalar|
+|p_read7       |   in|    8|     ap_none|           p_read7|        scalar|
+|p_read8       |   in|    8|     ap_none|           p_read8|        scalar|
+|p_read9       |   in|    8|     ap_none|           p_read9|        scalar|
+|p_read10      |   in|    8|     ap_none|          p_read10|        scalar|
+|p_read11      |   in|    8|     ap_none|          p_read11|        scalar|
+|p_read12      |   in|    8|     ap_none|          p_read12|        scalar|
+|p_read13      |   in|    8|     ap_none|          p_read13|        scalar|
+|p_read14      |   in|    8|     ap_none|          p_read14|        scalar|
+|p_read15      |   in|    8|     ap_none|          p_read15|        scalar|
+|p_read16      |   in|    8|     ap_none|          p_read16|        scalar|
+|p_read17      |   in|    8|     ap_none|          p_read17|        scalar|
+|p_read18      |   in|    8|     ap_none|          p_read18|        scalar|
+|p_read19      |   in|    8|     ap_none|          p_read19|        scalar|
+|p_read20      |   in|    8|     ap_none|          p_read20|        scalar|
+|p_read21      |   in|    8|     ap_none|          p_read21|        scalar|
+|p_read22      |   in|    8|     ap_none|          p_read22|        scalar|
+|p_read23      |   in|    8|     ap_none|          p_read23|        scalar|
+|p_read24      |   in|    8|     ap_none|          p_read24|        scalar|
+|p_read25      |   in|    8|     ap_none|          p_read25|        scalar|
+|p_read26      |   in|    8|     ap_none|          p_read26|        scalar|
+|p_read27      |   in|    8|     ap_none|          p_read27|        scalar|
+|p_read28      |   in|    8|     ap_none|          p_read28|        scalar|
+|p_read29      |   in|    8|     ap_none|          p_read29|        scalar|
+|p_read30      |   in|    8|     ap_none|          p_read30|        scalar|
+|p_read31      |   in|    8|     ap_none|          p_read31|        scalar|
+|p_read32      |   in|    8|     ap_none|          p_read32|        scalar|
+|p_read33      |   in|    8|     ap_none|          p_read33|        scalar|
+|p_read34      |   in|    8|     ap_none|          p_read34|        scalar|
+|p_read35      |   in|    8|     ap_none|          p_read35|        scalar|
+|p_read36      |   in|    8|     ap_none|          p_read36|        scalar|
+|p_read37      |   in|    8|     ap_none|          p_read37|        scalar|
+|p_read38      |   in|    8|     ap_none|          p_read38|        scalar|
+|p_read39      |   in|    8|     ap_none|          p_read39|        scalar|
++--------------+-----+-----+------------+------------------+--------------+
+
